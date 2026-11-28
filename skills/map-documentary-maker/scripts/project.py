@@ -9,7 +9,7 @@ DEFAULTS = {
     "width": 1920, "height": 1080, "fps": 30,
     "bbox": [-12, 0, 82, 54],          # lon0, lat0, lon1, lat1 of every map in the film
     "relief_px_per_deg": 60,
-    "voice": "am_michael", "speed": 1.0,
+    "voice": "am_michael", "speed": 1.0, "engine": None,  # "kokoro" or "piper"; None = auto-detect from voice
     "tail": 0.6,                        # seconds of picture after the last word of each part
     "crossfade": 0.25,                  # dissolve between scenes
     "loudness": -15,                    # LUFS of the final mix
